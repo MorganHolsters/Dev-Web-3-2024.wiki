@@ -64,7 +64,9 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+_[claire et complète + comment il se débrouille actuellement]_  
+
+via messenger ou whatsapp en envoyant des messages individuels
 
 ## 2.3. Solution imaginée avec le client 
 
