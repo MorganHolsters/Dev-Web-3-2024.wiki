@@ -15,10 +15,31 @@
 
 # 1. Description du Client
 
- 
-## 1.1 Présentation du client 
+## 1.1 Présentation du Client : Gaël Fosty
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+### Informations Générales
+
+- **Nom** : Gaël Fosty
+- **Profession** : Institutrice en 3ème primaire
+- **Passions** : Passionnée des chevaux depuis toujours
+Avec une passion indéniable pour l'équitation et un dévouement à l'enseignement, Gaël Fosty cherche à enrichir l'expérience d'apprentissage de ses élèves tout en simplifiant la gestion de ses cours et événements grâce à une solution numérique adaptée à ses besoins spécifiques.
+### Vie Personnelle
+
+- **Famille** : Mère d'une fille de 4 ans. La garde est partagée avec son ex-compagnon, un week-end sur deux.
+
+### Activités Professionnelles
+
+- **Emploi Principal** : Enseigne normalement durant les week-ends quand elle n'a pas sa fille. Parfois, elle donne des cours même lorsqu'elle a la garde de sa fille.
+- **Disponibilités** : Ne travaille pas le lundi et mercredi après-midi. Ces moments sont souvent consacrés à l'entretien régulier des chevaux.
+- **Spécialité** : Préfère l'équifile, mais donne également des cours d'équitation traditionnelle.
+
+### Objectifs et Besoins
+
+Gaël souhaite structurer ses cours d'équitation avec des objectifs définis et pouvoir attribuer des badges, voire même de petits certificats informatifs, à ses élèves en fonction de leur progression et apprentissage. Elle organise généralement des cours d'une durée de 1h à 1h30, avec un intervalle de 15 minutes entre chaque session.
+
+### Projet de Plateforme
+
+Gaël aspire à avoir une plateforme lui permettant d'organiser ses cours, planifier des événements tels que les stages et les sessions régulières, ainsi que partager diverses photos liées à ses activités. Cette plateforme servirait également à mieux structurer la progression et la reconnaissance des compétences de ses élèves à travers un système de badges et de certificats.
 
 ## 1.2 Contacts avec le client
 
