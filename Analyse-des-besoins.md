@@ -28,10 +28,8 @@ Avec une passion indéniable pour l'équitation et un dévouement à l'enseignem
 
 - **Famille** : Mère d'une fille de 4 ans. La garde est partagée avec son ex-compagnon, un week-end sur deux.
 
-### Activités Professionnelles
-
-- **Emploi Principal** : Enseigne normalement durant les week-ends quand elle n'a pas sa fille. Parfois, elle donne des cours même lorsqu'elle a la garde de sa fille.
-- **Disponibilités** : Ne travaille pas le lundi et mercredi après-midi. Ces moments sont souvent consacrés à l'entretien régulier des chevaux.
+### Activités 
+- **Disponibilités** : Ne travaille pas le lundi et mercredi après-midi. Ces moments sont souvent consacrés à l'entretien régulier des chevaux. Enseigne normalement durant les week-ends quand elle n'a pas sa fille. Parfois, elle donne des cours même lorsqu'elle a la garde de sa fille.
 - **Spécialité** : Préfère l'équifile, mais donne également des cours d'équitation traditionnelle.
 
 ### Objectifs et Besoins
