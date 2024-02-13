@@ -12,7 +12,7 @@ Morgan Holsters | Crillow | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Ce projet vise à développer un site web pour Gaël Fosty, spécialisée dans l'enseignement de l'équitation à travers des cours privés, collectifs et des stages. Le site permettra aux utilisateurs de consulter les disponibilités et de s'inscrire aux sessions en créant un profil via Facebook, une adresse mail ou Google.  
+Ce projet vise à développer un site web pour Gaël Fosty, institutrice primaire a temps plein, et spécialisée dans l'enseignement de l'équitation à travers des cours privés, collectifs et des stages durant son temps libre. Le site permettra aux utilisateurs de consulter les disponibilités et de s'inscrire aux sessions crée par Gaël en créant un profil via Facebook, une adresse mail ou Google.  
 [avec 1-3 maquettes principales pour illustrer.]
 
 ## Technologies choisies
