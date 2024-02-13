@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
+Morgan Holsters | Crillow | [Lien US] | [Lien US] 
 [nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
@@ -12,13 +12,15 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Ce projet vise à développer un site web pour Gaël Fosty, spécialisée dans l'enseignement de l'équitation à travers des cours privés, collectifs et des stages. Le site permettra aux utilisateurs de consulter les disponibilités et de s'inscrire aux sessions en créant un profil via Facebook, une adresse mail ou Google.  
+[avec 1-3 maquettes principales pour illustrer.]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Express
+* Frontend : Angular
+* Justificatif: Angular est choisi pour sa facilité de développement d'applications dynamiques et interactives côté client, offrant une expérience utilisateur riche et réactive. Express, quant à lui, est utilisé pour le backend pour sa simplicité et sa flexibilité dans la création d'APIs RESTful, permettant une communication efficace entre le frontend et la base de données. Ces technologies sont bien adaptées pour gérer les inscriptions des utilisateurs, les authentifications via Facebook, Google ou email, et la mise à jour des disponibilités des cours en temps réel.
+* Autres technologies utiles : MongoDB pour la base de données, pour sa facilité d'intégration avec Express et son schéma flexible, idéal pour gérer les données des utilisateurs et les slots de cours. Auth0 pour l'authentification, pour simplifier la mise en place de l'authentification sécurisée avec divers fournisseurs (Facebook, Google, email).
 
 ## Site du projet
 
