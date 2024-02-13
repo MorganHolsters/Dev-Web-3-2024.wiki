@@ -21,7 +21,8 @@
 
 - **Nom** : Gaël Fosty
 - **Profession** : Institutrice en 3ème primaire
-- **Passions** : Passionnée des chevaux depuis toujours
+- **Passions** : Passionnée des chevaux depuis toujours  
+
 Avec une passion indéniable pour l'équitation et un dévouement à l'enseignement, Gaël Fosty cherche à enrichir l'expérience d'apprentissage de ses élèves tout en simplifiant la gestion de ses cours et événements grâce à une solution numérique adaptée à ses besoins spécifiques.
 ### Vie Personnelle
 
