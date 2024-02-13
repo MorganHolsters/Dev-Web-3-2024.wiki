@@ -5,7 +5,7 @@
 2. 
    [2.a Analyse des besoins](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Analyse-des-besoins)
    - [Description du client](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Analyse-des-besoins#Description-du-Client)
-   - [Description du projet](https://github.com/MorganHolsters/Dev-Web-3-2202423/wiki/Analyse-des-besoins#Description-du-Projet)
+   - [Description du projet](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Analyse-des-besoins#2-description-du-projet)
 
    [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Epic-Us-Backlog)
 
