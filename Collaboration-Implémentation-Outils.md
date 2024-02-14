@@ -47,11 +47,11 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 Le groupe communique via Discord et a planifié de faire une réunion par semaine.
 
 ## Réunion 1 : 14/02
-il faut organiser une réunion avec le client.
-faire des maquettes canvas pour conceptualiser le projet pour montrer au client
-mettre en place quelque chose où la clients peut définir les plages horraires disponibles sur les leçons et de permettre aux clients de réserver via le site.
-Il faut que le site web soit en format mobile en priorité.
-On va attendre la réunion client avant d'attribuer les EPICS aux membre du groupe et avant de découper les EPICS en US
+il faut organiser une réunion avec le client.  
+faire des maquettes canvas pour conceptualiser le projet pour montrer au client  
+mettre en place quelque chose où la clients peut définir les plages horraires disponibles sur les leçons et de permettre aux clients de réserver via le site.  
+Il faut que le site web soit en format mobile en priorité.  
+On va attendre la réunion client avant d'attribuer les EPICS aux membre du groupe et avant de découper les EPICS en US  
 
 ### EPICs
 1. Création de comptes utilisateurs
