@@ -64,6 +64,9 @@ On va attendre la réunion client avant d'attribuer les EPICS aux membre du grou
 ### Planification réunion client
 on planifie une réunion client aujourd'hui pour valider les EPICS, la prochaine réunion client aura pour but de montrer des maquettes de projet (canvas)
 
+### Planification next réunion groupe
+Répartir les EPICS en étudiant et valider la découpe des EPICS en US
+
 
 # 2. Ambiance dans le groupe
 
