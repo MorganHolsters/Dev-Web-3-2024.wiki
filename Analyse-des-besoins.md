@@ -30,11 +30,11 @@ Avec une passion indéniable pour l'équitation et un dévouement à l'enseignem
 
 ### Activités 
 - **Disponibilités** : Ne travaille pas le lundi et mercredi après-midi. Ces moments sont souvent consacrés à l'entretien régulier des chevaux. Enseigne normalement durant les week-ends quand elle n'a pas sa fille. Parfois, elle donne des cours même lorsqu'elle a la garde de sa fille.
-- **Spécialité** : Préfère l'équifile, mais donne également des cours d'équitation traditionnelle.
+- **Spécialité** : Préfère l'équifeel, le travail à pied, mais donne également des cours de travail monté.
 
 ### Objectifs et Besoins
 
-Gaël souhaite structurer ses cours d'équitation avec des objectifs définis et pouvoir attribuer des badges, voire même de petits certificats informatifs, à ses élèves en fonction de leur progression et apprentissage. Elle organise généralement des cours d'une durée de 1h à 1h30, avec un intervalle de 15 minutes entre chaque session.
+Gaël souhaite structurer ses cours d'équitation avec des objectifs définis et pouvoir attribuer des badges, voire même de petits certificats informatifs, à ses élèves en fonction de leur progression et apprentissage. Elle organise généralement des cours d'une durée de 1h à 1h30, avec un intervalle de 15 minutes entre chaque session. Elle souhaite pouvoir faire ces horaires vraiment sur mesure sans contraintes prédéfinies.
 
 ### Projet de Plateforme
 
@@ -43,6 +43,8 @@ Gaël aspire à avoir une plateforme lui permettant d'organiser ses cours, plani
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
+
+Soit a partir de 20h en semaine. sinon, les weekends des semaines pairs, les lundis entre 9h et 14h30. Prevenez moi au moins 24h a l'avance
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
