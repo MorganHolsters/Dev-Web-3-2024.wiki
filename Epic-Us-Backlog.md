@@ -21,6 +21,82 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
+## Epic Meire Julien 
+![epic](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/fe6f9d5f-d6fe-4a25-ae47-39fbc7b51ed2)
+
+### Epic Inscription 
+
+Un utilisateur peut décider de s'inscrire par le formulaire proposé ou par le billet de 
+Facebook ou Instagram
+
+Un utilisateur possédant déja un compte peut s'y connecter
+
+Une fois connecté, un utilisateur peut: 
+- modifier sa photo de profil et description
+- supprimer son compte
+- modifier ses information pesonnelles
+- se déconnecter 
+
+Une opération d'inscription génerera une nouvelle entrée dans la DB
+Une suppression retirera les informations de l'utilisateur de la DB
+une modification apportera des changements dans la DB
+
+Les logins de l'utilisateur doivent être conservés de manière sécurisée pour permettre une nouvelle connexion rapide
+
+### US associées
+
+<details>
+<summary> liste US </summary>
+
+- Inscription par formulaire   
+En tant que nouvel utilisateur, je souhaite pouvoir m'inscrire en encodant mes informations personnelles, afin de bénéficier d'un compte utilisateur sur la plateforme voulue
+ 
+- Inscription par Facebook  
+En tant que nouvel utilisateur, je souhaite pouvoir m'inscrire via mes creditentials Facebook, afin de bénéficier d'un compte utilisateur sur la plateforme voulue
+ 
+- Inscription par Instagram  
+En tant que nouvel utilisateur, je souhaite pouvoir m'inscrire via mes creditentials Instagram, afin de bénéficier d'un compte utilisateur sur la plateforme voulue
+
+- Ajout dans la DB d'un nouvel utilisateur  
+En tant qu'admin du site, je souhaite une automatisation inscrire mon nouvel utilisateur dans ma DB, afin d'être sur d'être à jour sur le nombre de mes utilisateurs 
+
+- Connexion si compte existant  
+En tant qu'utilisateur possédant un compte valide, je souhaite pouvoir me connecter à la plateforme, afin de pouvoir bénéficier des fonctionnalités qu'elle propose
+
+- Connexion via creditentials enregistrés  
+En tant qu'utilisateur, je souhaite pouvoir me connecter sans encoder à chaque fois mes informations, afin de ne pas perdre de temps et d'accéder rapidement au site
+
+- Enregistrement creditentials 
+En tant qu'admin, je souhaite disposer d'un endroit sécurisé où seront stockés les cookies de connexion de mes utilisateurs, afin qu'ils se connectent rapidement sans qu'un tiers ne puissent intercepter leurs creditentials 
+
+- Modification données personnelles  
+En tant qu'utilisateur possédant un compte valide, je souhaite pouvoir modifier mes informations personnelles, afin d'être sur de pouvoir être contacté au bon numéro ou à la bonne adresse
+
+- Modification dans la DB lors de modifs de données utilisateurs  
+En tant qu'admin, je souhaite que lors de modifications de données personnelles chez un utilisateurs ces dernières soit immédiatment mises à jour dans ma DB afin de posséder des informations correctes sur mes utilisateurs 
+
+- Ajout photo  
+En tant qu'utilisateur, je souhaite pouvoir ajouter une photo de profil, afin de customizer mon compte et de me sentir unique
+
+- modification photo  
+En tant qu'utilisateur, je souhaite pouvoir modifier ma photo de profil, afin de customizer mon compte et de me sentir unique si la précédente ne me plaît plus
+
+- ajout phrase  
+En tant qu'utilisateur, je souhaite pouvoir ajouter une description pour mon profil, afin de customizer mon compte et de me sentir unique
+
+- modification phrase  
+En tant qu'utilisateur, je souhaite pouvoir modifier ma description de profil, afin de customizer mon compte et de me sentir unique si la précédente ne me plaît plus
+ 
+- Déconnexion  
+En tant qu'utilisateur, je souhaite pouvoir me déconnecter de mon compte, afin que quiconque possédant mon appareil puisse y accéder 
+
+- Suppression du compte   
+En tant qu'utilisateur, je souhaite pouvoir supprimer mon compte, afin de m'assurer que mon compte ne reste pas actif sans que je l'utilise 
+
+- Suppression dans la DB de l'utilisateur ayant supprimé son compte  
+En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur ce dernier soit automatiquement supprimé de la DB, afin de rester à jour sur le nombre d'utilisateurs 
+</details>
+
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
