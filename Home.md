@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Morgan Holsters | [MorganHolsters](https://github.com/MorganHolsters) | [Lien US] | [Lien US] 
 Julien Meire | julienmeire | [Lien US] | [Lien US] 
 Logan Montalto | logan-montalto | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Jonas Gendebien | Ciran0 | [Lien US] | [Lien US] 
 
 
 ## Description du projet
