@@ -11,11 +11,11 @@
 
 _[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
-* Administrateur : [Explication du métier]
+* Administrateur : Cliente du projet, personne faisant la gestion de la newsletter et des rendez-vous
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client connecté : Utilisateur ayant crée un compte, peut prendre des rendez-vous et consulter la newsletter
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Visiteur : Utilisateur n'ayant pas crée de compte, peut consulter la newsletter
 
 # 2. EPICs
 
