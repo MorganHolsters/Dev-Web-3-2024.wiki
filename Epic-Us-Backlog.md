@@ -23,7 +23,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 2. Gestion de compte par les utilisateurs
 3. Prise de rendez-vous (Logan Montalto)
 4. Mangement administrateur (Jonas Gendebien)
-5. Gestion de newsletter/Blog
+5. Gestion de newsletter/Blog<br>
 (6. payement en ligne)
 
 
