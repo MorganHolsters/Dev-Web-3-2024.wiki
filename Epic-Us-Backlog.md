@@ -19,7 +19,13 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 # 2. EPICs
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+1. Création de comptes utilisateurs
+2. Gestion de compte par les utilisateurs
+3. Prise de rendez-vous
+4. Mangement administrateur
+5. Gestion de newsletter/Blog 
+(6. payement en ligne)
+
 
 ## Epic Meire Julien 
 ![epic](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/fe6f9d5f-d6fe-4a25-ae47-39fbc7b51ed2)
