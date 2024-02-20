@@ -19,12 +19,24 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 # 2. EPICs
 
-1. Création de comptes utilisateurs (Julien Meire)
-2. Gestion de compte par les utilisateurs
-3. Prise de rendez-vous (Logan Montalto)
-4. Mangement administrateur (Jonas Gendebien)
-5. Gestion de newsletter/Blog<br>
-(6. payement en ligne)
+## 2.1. Gestion de compte utilisateurs
+Un utilisateur doit  être capable de créer un compte, de le supprimer ainsi que de modifier toutes ses informations personnelles liées à son compte.
+Un utilisateur avec un compte doit pouvoir se connecter et se déconnecter.
+Un utilisateur avec un compte doit avoir un moyen de récupérer ses accès en cas de perte de mot de passe.
+Pour la création de compte, l'utilisateur doit fournir une adresse mail valide et un mot de passe.
+## 2.2. Prise de rendez-vous
+Un utilisateur connecté doit être capable de réserver une plage horaire disponible 
+## 2.3. Management administrateur
+L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
+## 2.4. Gestion de newsletter/Blog
+L'administratrice du site doit pouvoir rédiger et publier des articles sur la newsletter du site Web.
+Les utilisateurs connectés peuvent lire les articles de la newsletter.
+## 2.5. Gestion des badges
+L'administratrice du site doit pouvoir ajouter des badges aux profils de certains utilisateurs remplissant certaines conditions ("premier cours", "newbie", "cavalier avancé", ...)
+## 2.6. Notifications
+L'administratrice doit recevoir un notification du site dans le cas où un rendez-vous est modifié ou supprimé.
+Un utilisateur doit recevoir un notification dans le cas où un de ses rendez vous est modifié, dans le cas où il reçoit un badge ou si des informations sont publiées dans la newsletter
+## 2.7. (payement en ligne)
 
 
 ## Epic Meire Julien 
