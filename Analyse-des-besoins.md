@@ -72,7 +72,7 @@ via messenger ou whatsapp en envoyant des messages individuels
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
-- Créer une interface web utilisable sur mobile ainsi qu'une identité (nom et logo).
+- Créer une interface web utilisable avec une préférence du client sur mobile ainsi qu'une identité (nom et logo).
 
 - Comme interface, elle préfère le deuxième schéma montré.
 ![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/198f03f1-28c6-4864-a1f4-8df9d1968510)
