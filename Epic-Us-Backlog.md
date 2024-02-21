@@ -28,7 +28,7 @@ Pour la création de compte, l'utilisateur doit fournir une adresse mail valide 
 Un utilisateur connecté doit être capable de réserver une plage horaire disponible 
 ## 2.3. Management administrateur
 L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
-## 2.4. Gestion de newsletter/Blog
+## 2.4. Gestion de newsletter/Blog (logan)
 L'administratrice du site doit pouvoir rédiger et publier des articles sur la newsletter du site Web.
 Les utilisateurs connectés peuvent lire les articles de la newsletter.
 ## 2.5. Gestion des badges
