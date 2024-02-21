@@ -20,48 +20,10 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 # 2. EPICs
 
 ## 2.1. Gestion de compte utilisateurs
-Un utilisateur doit  être capable de créer un compte, de le supprimer ainsi que de modifier toutes ses informations personnelles liées à son compte.
-Un utilisateur avec un compte doit pouvoir se connecter et se déconnecter.
-Un utilisateur avec un compte doit avoir un moyen de récupérer ses accès en cas de perte de mot de passe.
-Pour la création de compte, l'utilisateur doit fournir une adresse mail valide et un mot de passe.
-## 2.2. Prise de rendez-vous
-Un utilisateur connecté doit être capable de réserver une plage horaire disponible 
-## 2.3. Management administrateur
-L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
-## 2.4. Gestion de newsletter/Blog (logan)
-L'administratrice du site doit pouvoir rédiger et publier des articles sur la newsletter du site Web.
-Les utilisateurs connectés peuvent lire les articles de la newsletter.
-## 2.5. Gestion des badges
-L'administratrice du site doit pouvoir ajouter des badges aux profils de certains utilisateurs remplissant certaines conditions ("premier cours", "newbie", "cavalier avancé", ...)
-## 2.6. Notifications
-L'administratrice doit recevoir un notification du site dans le cas où un rendez-vous est modifié ou supprimé.
-Un utilisateur doit recevoir un notification dans le cas où un de ses rendez vous est modifié, dans le cas où il reçoit un badge ou si des informations sont publiées dans la newsletter
-## 2.7. (payement en ligne)
-
-
-## Epic Meire Julien 
-![epic](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/fe6f9d5f-d6fe-4a25-ae47-39fbc7b51ed2)
-
-### Epic Inscription 
-
-Un utilisateur peut décider de s'inscrire par le formulaire proposé ou par le billet de 
-Facebook ou Instagram
-
-Un utilisateur possédant déja un compte peut s'y connecter
-
-Une fois connecté, un utilisateur peut: 
-- modifier sa photo de profil et description
-- supprimer son compte
-- modifier ses information pesonnelles
-- se déconnecter 
-
-Une opération d'inscription génerera une nouvelle entrée dans la DB
-Une suppression retirera les informations de l'utilisateur de la DB
-une modification apportera des changements dans la DB
-
-Les logins de l'utilisateur doivent être conservés de manière sécurisée pour permettre une nouvelle connexion rapide
-
-### US associées
+Un utilisateur doit  être capable de créer un compte, de le supprimer ainsi que de modifier toutes ses informations personnelles liées à son compte.  
+Un utilisateur avec un compte doit pouvoir se connecter et se déconnecter.  
+Un utilisateur avec un compte doit avoir un moyen de récupérer ses accès en cas de perte de mot de passe.  
+Pour la création de compte, l'utilisateur doit fournir une adresse mail valide et un mot de passe.  
 
 <details>
 <summary> liste US </summary>
@@ -114,6 +76,23 @@ En tant qu'utilisateur, je souhaite pouvoir supprimer mon compte, afin de m'assu
 - Suppression dans la DB de l'utilisateur ayant supprimé son compte  
 En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur ce dernier soit automatiquement supprimé de la DB, afin de rester à jour sur le nombre d'utilisateurs 
 </details>
+
+![epic](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/fe6f9d5f-d6fe-4a25-ae47-39fbc7b51ed2)
+
+## 2.2. Prise de rendez-vous
+Un utilisateur connecté doit être capable de réserver une plage horaire disponible 
+## 2.3. Management administrateur
+L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
+## 2.4. Gestion de newsletter/Blog (logan)
+L'administratrice du site doit pouvoir rédiger et publier des articles sur la newsletter du site Web.
+Les utilisateurs connectés peuvent lire les articles de la newsletter.
+## 2.5. Gestion des badges
+L'administratrice du site doit pouvoir ajouter des badges aux profils de certains utilisateurs remplissant certaines conditions ("premier cours", "newbie", "cavalier avancé", ...)
+## 2.6. Notifications
+L'administratrice doit recevoir un notification du site dans le cas où un rendez-vous est modifié ou supprimé.
+Un utilisateur doit recevoir un notification dans le cas où un de ses rendez vous est modifié, dans le cas où il reçoit un badge ou si des informations sont publiées dans la newsletter
+## 2.7. (payement en ligne)
+
 
 ## Epic Morgan Holsters
 
