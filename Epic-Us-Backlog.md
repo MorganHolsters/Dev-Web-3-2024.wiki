@@ -115,6 +115,8 @@ En tant qu'utilisateur, je souhaite pouvoir supprimer mon compte, afin de m'assu
 En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur ce dernier soit automatiquement supprimé de la DB, afin de rester à jour sur le nombre d'utilisateurs 
 </details>
 
+## Epic Morgan Holsters
+
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
