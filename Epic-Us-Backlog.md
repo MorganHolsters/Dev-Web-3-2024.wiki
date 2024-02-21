@@ -91,6 +91,22 @@ L'administratrice du site doit pouvoir ajouter des badges aux profils de certain
 ## 2.6. Notifications
 L'administratrice doit recevoir un notification du site dans le cas où un rendez-vous est modifié ou supprimé.
 Un utilisateur doit recevoir un notification dans le cas où un de ses rendez vous est modifié, dans le cas où il reçoit un badge ou si des informations sont publiées dans la newsletter
+
+<details>
+<summary> Liste US associées </summary>
+
+- En tant qu'administrateur du site, je souhaite recevoir une notification en cas d'annulation d'un rendez-vous par un utilisateur, afin de ne pas me déplacer pour rien.  
+
+- En tant qu'administrateur du site, je souhaite recevoir une notification en cas de modification d'un rendez-vous (cheval de l'utilisateur ou celui mis à disposition), afin d'adapter mon horaire et proposer la même durée de leçons pour tous mes utilisateurs.  
+
+- En tant qu'utilisateur du site, je souhaite recevoir une notification en cas de modification d'un rendez-vous (problème d'horaire ou indisponibilité soudaine du matériel), afin de prendre au mieux mes dispositions et ne pas rester sans infomrations en cas de changements.  
+
+- En tant qu'utilisateur du site, je souhaite recevoir une notification en cas d'obtention d'un nouveau badge, afin de connaître mes évolutionts et prouesses réalisés lors de ma séance.  
+
+-  En tant qu'utilisateur du site, je souhaite recevoir une notification en cas de publication dans la newsletter, afin de me tenir informé des dernières actualités et réagir à ces dernières.  
+
+</details>
+
 ## 2.7. (payement en ligne)
 
 
