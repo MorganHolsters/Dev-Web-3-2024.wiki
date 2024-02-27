@@ -91,13 +91,59 @@ Un utilisateur connecté doit être capable de réserver une plage horaire dispo
 
 - en tant qu'administratrice, je dois être capable de consulter les plages horraires qui ont été réservé et par qui
 
+</details>
+
 ## 2.3. Management administrateur
 L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
+
+<details>
+<summary> liste US </summary>
+
+- en tant qu'administratrice du site, je dois être capable de supprimer un compte utilisateur
+
+- en tant qu'administratrice du site, je dois être capable de modifier les plages horaires disponibles
+
+- en tant qu'administratrice du site, je dois être capable de supprimer un rendez-vous pris par un utilisateur
+
+</details>
+
 ## 2.4. Gestion de newsletter/Blog (logan)
 L'administratrice du site doit pouvoir rédiger et publier des articles sur la newsletter du site Web.
 Les utilisateurs connectés peuvent lire les articles de la newsletter.
+
+<details>
+<summary> liste US </summary>
+
+- en tant qu'utilisateur, je dois être capable de consulter la newsletter du site
+
+- en tant qu'utilisateur, je dois être capable de consulter un article spécifique de la newsletter
+
+- en tant qu'administratrice du site, je dois être capable de rédiger et ajouter un nouvel article à la newsletter
+
+- en tant qu'administratice du site, je dois être capable de supprimer un article de la newsletter
+
+</details>
+
 ## 2.5. Gestion des badges
 L'administratrice du site doit pouvoir ajouter des badges aux profils de certains utilisateurs remplissant certaines conditions ("premier cours", "newbie", "cavalier avancé", ...)
+
+<details>
+<summary> liste US </summary>
+
+- en tant qu'administratrice, je dois être capable de créer de nouveaux badges
+
+- en tant qu'administratrice, je dois être capable de supprimer des badges existant
+
+- en tant qu'administratice, je dois être capable de donner un badge à un utilisateur
+
+- en tant qu'administratice, je dois être capable de retirer un badge à un utilisateur
+
+- en tant qu'utilisateur, je dois être capable de consulter les badges acquis
+
+- en tant qu'utilisateur, je dois être capable de choisir le badge qui s'affiche à côté de mon profil
+
+</details>
+
 ## 2.6. Notifications
 L'administratrice doit recevoir un notification du site dans le cas où un rendez-vous est modifié ou supprimé.
 Un utilisateur doit recevoir un notification dans le cas où un de ses rendez vous est modifié, dans le cas où il reçoit un badge ou si des informations sont publiées dans la newsletter
