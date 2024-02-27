@@ -76,7 +76,9 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 - Comme interface, elle préfère le deuxième schéma montré.
 ![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/198f03f1-28c6-4864-a1f4-8df9d1968510)
-![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64017390/389cb38d-3eea-487e-94aa-11200a3e6e72)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64017390/050448fc-6652-46f2-b5c9-d1b1461643f1)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64017390/3936a17f-fa61-40d8-9cd0-a91d8942a382)
+
 
 
 - Un système de payement en ligne peut être intégré. Elle doit encore y réfléchir car présente avantages comme incovénients, moins de réservation abusive mais plus de manipulation pour elle si on a besoin de rembourser suite à une annulation.
