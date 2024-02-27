@@ -89,6 +89,10 @@ Un utilisateur connecté doit être capable de réserver une plage horaire dispo
 
 - en tant qu'utilisateur, je dois être capable de réserver une plage horaire
 
+- en tant qu'utilisateur, je dois être capable de supprimer un rendez-vous pris
+
+- en tant qu'utilisateur, je dois être capable de modifier l'heure d'un rendez-vous pris
+
 - en tant qu'administratrice, je dois être capable de consulter les plages horraires qui ont été réservé et par qui
 
 </details>
