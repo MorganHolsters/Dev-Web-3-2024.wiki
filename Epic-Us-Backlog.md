@@ -81,6 +81,11 @@ En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur
 
 ## 2.2. Prise de rendez-vous
 Un utilisateur connecté doit être capable de réserver une plage horaire disponible 
+
+<details>
+<summary> liste US </summary>
+
+
 ## 2.3. Management administrateur
 L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
 ## 2.4. Gestion de newsletter/Blog (logan)
