@@ -85,6 +85,11 @@ Un utilisateur connecté doit être capable de réserver une plage horaire dispo
 <details>
 <summary> liste US </summary>
 
+- en tant qu'utilisateur, je dois être capable de consulter les plages horaires disponibles
+
+- en tant qu'utilisateur, je dois être capable de réserver une plage horaire
+
+- en tant qu'administratrice, je dois être capable de consulter les plages horraires qui ont été réservé et par qui
 
 ## 2.3. Management administrateur
 L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
