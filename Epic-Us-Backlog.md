@@ -108,7 +108,7 @@ Un utilisateur connecté doit être capable de réserver une plage horaire dispo
 
 - en tant qu'administratrice, je dois être capable de confirmer que le rendez-vous le rendez-vous as eu lieu
 
-<details>
+</details>
 
 ## 2.3. Management administrateur
 L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
