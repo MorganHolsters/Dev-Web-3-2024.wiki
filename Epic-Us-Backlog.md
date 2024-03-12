@@ -148,9 +148,9 @@ L'administratrice du site doit pouvoir ajouter des badges aux profils de certain
 
 - en tant qu'administratrice, je dois être capable de supprimer des badges existant
 
-- en tant qu'administratice, je dois être capable de donner un badge à un utilisateur
+- en tant qu'administratrice, je dois être capable de donner un badge à un utilisateur
 
-- en tant qu'administratice, je dois être capable de retirer un badge à un utilisateur
+- en tant qu'administratrice, je dois être capable de retirer un badge à un utilisateur
 
 - en tant qu'utilisateur, je dois être capable de consulter les badges acquis
 
