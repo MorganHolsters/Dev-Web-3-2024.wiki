@@ -25,7 +25,7 @@
 
     [6.b Collaboration, implémentation, outils](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Collaboration-Implémentation-Outils)
 
-7. [Présentations et Vidéos US perso](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/US-personelles-videos)
+7. [Présentations et Vidéos US perso](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/US-personelles-videos). 
 7.a [US Morgan](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/US-Perso-Morgan)
 
 8. [Testing](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Testing)
