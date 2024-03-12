@@ -100,10 +100,6 @@ Un utilisateur connecté doit être capable de réserver une plage horaire dispo
 
 - en tant qu'administratrice, je dois être capable de consulter les plages horaires qui ont été réservé et par qui
 
-- en tant qu'administratrice, je dois être avertis des annulations dans mon horaire
-
-- en tant qu'administratrice, je dois être avertis des prise de rendez-vous
-
 - en tant qu'administratrice, je dois être capable d'annuler un rendez-vous
 
 - en tant qu'administratrice, je dois être capable de confirmer que le rendez-vous le rendez-vous as eu lieu
@@ -137,8 +133,6 @@ Les utilisateurs connectés peuvent lire les articles de la newsletter.
 - en tant qu'utilisateur, je dois être capable de consulter la newsletter du site
 
 - en tant qu'utilisateur, je dois être capable de consulter un article spécifique de la newsletter
-
-- en tant qu'utilisateur, je souhaite pouvoir recevoir une notification en cas d'ajout d'un article
 
 - en tant qu'administratrice du site, je dois être capable de rédiger et ajouter un nouvel article à la newsletter
 
