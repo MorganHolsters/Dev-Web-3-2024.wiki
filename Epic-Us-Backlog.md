@@ -19,11 +19,11 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 # 2. EPICs
 
-![](https://cdn.discordapp.com/attachments/1204429927768920130/1216878914085847120/bitmap_g483.png?ex=6601fdcd&is=65ef88cd&hm=f54138c094ce420e29a531d1a8e17cf2e59dbc028937162c4b001e3e7e419a1a&)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/8f985736-0703-46c3-a1da-a4bf79375e28))
 
 ## 2.1. Gestion de compte utilisateurs
 
-![](https://cdn.discordapp.com/attachments/1204429927768920130/1216878913569951805/bitmap_g480.png?ex=6601fdcd&is=65ef88cd&hm=aa58e13f5c4fc6d8b2c90e057bead724735279c7d0d9b1692bd1f1edfc13285a&)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/3d92ef24-d857-4a26-88a2-e9f7b5a9b210))
 
 Un utilisateur doit  être capable de créer un compte, de le supprimer ainsi que de modifier toutes ses informations personnelles liées à son compte.  
 Un utilisateur avec un compte doit pouvoir se connecter et se déconnecter.  
@@ -87,7 +87,7 @@ En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur
 ## 2.2. Prise de rendez-vous
 Un utilisateur connecté doit être capable de réserver une plage horaire disponible. Un administrateur doit être capable de définir des horaires et des jours précis.
 
-![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64076952/5471fe99-6de1-4d7f-8f50-8666b6c575da)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/c9716db8-7cbb-4940-b0bf-49569f11080a)
 
 <details>
 <summary> liste US </summary>
@@ -122,7 +122,7 @@ L'administratrice du site doit pouvoir supprimer des comptes utilisateur, suppri
 
 ## 2.4. Gestion de newsletter/Blog (logan)
 
-![](https://cdn.discordapp.com/attachments/1204429927768920130/1216878914312601800/bitmap_g484.png?ex=6601fdcd&is=65ef88cd&hm=7c4b59f6b345c8933539dc90b43bd75ce4a33b31a00e7a222cb46862cdfe1197&)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/53ddc359-f179-4f68-9749-f1221541e539)
 
 L'administratrice du site doit pouvoir rédiger et publier des articles sur la newsletter du site Web.
 Les utilisateurs connectés peuvent lire les articles de la newsletter.
