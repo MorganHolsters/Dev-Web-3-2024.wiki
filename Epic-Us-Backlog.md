@@ -132,6 +132,8 @@ Les utilisateurs connectés peuvent lire les articles de la newsletter.
 
 - en tant qu'utilisateur, je dois être capable de consulter un article spécifique de la newsletter
 
+- en tant qu'utilisateur, je souhaite pouvoir recevoir une notification en cas d'ajout d'un article
+
 - en tant qu'administratrice du site, je dois être capable de rédiger et ajouter un nouvel article à la newsletter
 
 - en tant qu'administratice du site, je dois être capable de supprimer un article de la newsletter
