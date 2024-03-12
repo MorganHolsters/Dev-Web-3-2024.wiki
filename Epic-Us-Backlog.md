@@ -87,7 +87,7 @@ En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur
 ## 2.2. Prise de rendez-vous
 Un utilisateur connecté doit être capable de réserver une plage horaire disponible. Un administrateur doit être capable de définir des horaires et des jours précis.
 
-![](![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64076952/83d80a39-7f65-44e5-9e9e-ce7b67315db6)
+![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64076952/5471fe99-6de1-4d7f-8f50-8666b6c575da)
 
 <details>
 <summary> liste US </summary>
