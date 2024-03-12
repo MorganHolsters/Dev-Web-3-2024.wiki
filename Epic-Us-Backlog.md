@@ -85,9 +85,9 @@ En tant qu'admin, je souhaite que lors d'une suppression d'un compte utilisateur
 ![epic](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/fe6f9d5f-d6fe-4a25-ae47-39fbc7b51ed2)
 
 ## 2.2. Prise de rendez-vous
-Un utilisateur connecté doit être capable de réserver une plage horaire disponible 
+Un utilisateur connecté doit être capable de réserver une plage horaire disponible. Un administrateur doit être capable de définir des horaires et des jours précis.
 
-![](https://cdn.discordapp.com/attachments/1204429927768920130/1216878913868009632/bitmap_g482.png?ex=6601fdcd&is=65ef88cd&hm=2f3eecd97ad29166efcbca12b1328a470a0517ffc8aa723178afe9881105f76c&)
+![](![image](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/64076952/83d80a39-7f65-44e5-9e9e-ce7b67315db6)
 
 <details>
 <summary> liste US </summary>
@@ -98,11 +98,17 @@ Un utilisateur connecté doit être capable de réserver une plage horaire dispo
 
 - en tant qu'utilisateur, je dois être capable de supprimer un rendez-vous pris
 
-- en tant qu'utilisateur, je dois être capable de modifier l'heure d'un rendez-vous pris
+- en tant qu'administratrice, je dois être capable de consulter les plages horaires qui ont été réservé et par qui
 
-- en tant qu'administratrice, je dois être capable de consulter les plages horraires qui ont été réservé et par qui
+- en tant qu'administratrice, je dois être avertis des annulations dans mon horaire
 
-</details>
+- en tant qu'administratrice, je dois être avertis des prise de rendez-vous
+
+- en tant qu'administratrice, je dois être capable d'annuler un rendez-vous
+
+- en tant qu'administratrice, je dois être capable de confirmer que le rendez-vous le rendez-vous as eu lieu
+
+<details>
 
 ## 2.3. Management administrateur
 L'administratrice du site doit pouvoir supprimer des comptes utilisateur, supprimer un rendez-vous pris et modifier les plages horaires disponibles.
