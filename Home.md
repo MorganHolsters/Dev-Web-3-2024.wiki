@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Morgan Holsters | [MorganHolsters](https://github.com/MorganHolsters) | [Lien US](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/US-Perso-Morgan) | [Lien US] 
 Julien Meire | julienmeire | [[Lien US](https://github.com/MorganHolsters/Dev-Web-3-2024/wiki/Epic-Us-Backlog#epic-meire-julien)] | [Lien US] 
 Logan Montalto | logan-montalto | [Lien US] | [Lien US] 
-Jonas Gendebien | Ciran0 | [Lien US] | [Lien US] 
+Jonas Gendebien | Ciran0 | [Lien US](https://github.com/users/MorganHolsters/projects/1/views/1?pane=issue&itemId=56199076) | [Lien US] 
 
 
 ## Description du projet
