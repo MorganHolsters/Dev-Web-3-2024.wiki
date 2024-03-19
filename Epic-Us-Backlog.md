@@ -201,3 +201,15 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+
+## 3.1. US Personelles
+
+### Jonas Gendebien
+US200 En tant qu'administratice, je dois pouvoir être capable d'ajouter un badge à un utilisateur du site pour pouvoir marquer certaines réussite de l'utilisateur.
+![g127666](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/b6d01552-c3ae-4da6-a988-4a937cafcb73)
+![g127576](https://github.com/Mo
+![g127472](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/8e7bce6e-048b-4a71-b432-706cef3e6c51)
+rganHolsters/Dev-Web-3-2024/assets/143200635/bc6e226a-bac4-462e-8643-89a7d66b472a)
+
+![g127380](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/143200635/95d53069-d4e2-4ce3-94c5-6f1b9e6fc34d)
+
