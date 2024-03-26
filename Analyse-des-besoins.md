@@ -121,10 +121,30 @@ Couleur du site et logo pas agressive (pas de rouge/orange), plutôt douce (past
  
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
+### Simplybook.me
+Apparaît comme un calendrier avec des taches qui comblent les jours. Dans notre cas, il pourrait y avoir beaucoup de trous dans les semaines donnant une impression de vide.
+
+### Zoho Bookings
+Intègre les payements et est facile d'utilisation mais à nouveau pas de fonctionnalités de blog et l'interface ne correspond pas au souhait de notre cliente.
+
+### Upper Hand
+Offre des statistiques et des suivis mais ne propose pas l'idée et les valeurs que souhaitent véhiculer notre cliente.
+
+### Mise en valeur
+Ce projet est fait sur mesure pour les besoins de la cliente. Son interface, code couleur et fonctionnalités sont tout ce qu'elle attend. Les autres solutions sont des produits tout fait qui ne colle pas à la version idéalisée de notre cliente. De plus, ayant le rôle d'admin, elle pourra gérer les utilisateurs et fonctionnalités de son application.
+
 ## 2.7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
+La cliente peut se contenter du MVP si les fonctionnalités attendues sont correctement implémentées.
+
 ## 2.8. Présentation des principes de conception UI et du Design
 
 _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+
+En corrélation avec les principes vus aux cours, nous avons décidé de faire une interface sobre pour ne pas surcharger l'utilisateur d'informations et optimiser son temps d'apprentissage.
+
+Pour ce faire, nous disposerons uniquement les prises de rendez-vous au centre de l'interface, les unes en dessous des autres. Une bannière permettant de naviguer entre les pages et c'est tout.
+
+La cliente nous a soumit son design idéal et son code couleur, nous nous efforcerons de les réaliser.
