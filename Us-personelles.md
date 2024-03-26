@@ -28,3 +28,6 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+
+## Julien Meire
+https://github.com/users/MorganHolsters/projects/1?pane=issue&itemId=53973210
