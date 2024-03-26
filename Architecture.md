@@ -10,9 +10,13 @@
 
 # 1. Backend
 
-## 1.1 Organisation du code
+## 1
+.1 Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+
+![orga](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/bfee39a6-2682-4f95-8c84-a6767f3732e5) 
+
 
 ## 1.2 Diagramme de classes UML
 
@@ -36,6 +40,14 @@
 ## 3.1 Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+
+
+![orga2](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/e5cbe147-4b14-4bc3-9d56-1e01b7da2007)
+
+![orga3](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/3c0a8290-df5c-4d75-a024-ecb631b26548)
+
+![orga4](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/79e732d9-81a9-4a3f-9936-195a35ac936f)
+
 
 ## 3.2 Apparence
 
