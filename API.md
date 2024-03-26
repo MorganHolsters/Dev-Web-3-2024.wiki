@@ -15,7 +15,41 @@
 ```
 ## 1. Choix de conception pour l'API
 
+Express.js est un framework minimaliste et flexible pour les applications web Node.js. Nous l'avons utilisé pour la création d'API RESTful en raison de sa simplicité et de sa grande flexibilité.
+
+Notre API utilise MySQL comme base de données relationnelle, avec une connexion directe. Cela implique l'utilisation de requêtes SQL directes pour interagir avec la base de données.
+
+Nous utilisons Express Router pour organiser les routes de l'API de manière modulaire et facilement maintenable.
+
+Les mots de passe des utilisateurs sont hashés avant d'être stockés en base de données, ce qui protége les informations sensibles des utilisateurs.
+
+Express-validator a été choisi pour valider les données d'entrée des utilisateurs, assurant l'intégrité des données.
+
 ## 2. Documentation de l'API
 _Lien vers la doc, ou directement la documentation_
 
+### Endpoint : GET /signup
+Description : Affiche le formulaire d'inscription.
+Méthode HTTP : GET
+Paramètres : Aucun
+Réponse réussie : Le formulaire d'inscription HTML.
+
+### Endpoint : GET /
+Description : Récupère tous les utilisateurs enregistrés dans la base de données.
+Méthode HTTP : GET
+Paramètres : Aucun
+Réponse réussie : Un tableau JSON contenant les détails de tous les utilisateurs.
+
+### Endpoint : POST /signup
+Description : Enregistre un nouvel utilisateur.
+Méthode HTTP : POST
+Paramètres :
+name (string, obligatoire) : Le nom de l'utilisateur.
+email (string, obligatoire) : L'adresse e-mail de l'utilisateur.
+password (string, obligatoire) : Le mot de passe de l'utilisateur (minimum 8 caractères).
+Réponse réussie : Redirection vers la page de contenu principal (ici blog).
+Réponse d'erreur : Un objet JSON contenant les détails de l'erreur.
+
 ## 3. Outils utilisés pour développer et tester l'API 
+
+Postman
