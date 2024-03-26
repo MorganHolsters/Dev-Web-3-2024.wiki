@@ -52,4 +52,19 @@ Réponse d'erreur : Un objet JSON contenant les détails de l'erreur.
 
 ## 3. Outils utilisés pour développer et tester l'API 
 
-Postman
+### Postman
+Requête GET sur l'url : "http://localhost:3000/signup" pour vérifier la bonne communication
+
+Requête POST en injectant : 
+````
+{
+   "name" : "Jullien",
+   "mail" : "julien@tets.com",
+   "password" : "123456aaa"
+}
+````
+Le tout en RAW et de type JSON.
+
+### curl en console
+
+Largement utilisé dans la console lors de la phase de débuggage des routes pour s'assurer qu'on puisse joindre correctement ces routes.
