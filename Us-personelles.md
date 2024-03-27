@@ -29,3 +29,5 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
+## Meire Julien
+https://github.com/users/MorganHolsters/projects/1/views/1?pane=issue&itemId=57834508
