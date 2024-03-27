@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [06] - Projet [Cheval]
 
 ## Membres du groupe
 
