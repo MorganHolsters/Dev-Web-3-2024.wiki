@@ -106,7 +106,13 @@ Nous oublions souvent d'activer le tracking lorsque l'on commence à travailler 
 
 ## 3.3 Outils de communication et de partage
 
+Discord
+
 ## 3.4 Outils de développement
+
+VsCode pour l'IDE.
+
+Jest pour les test.
 
 _[IDE, extensions, test, etc...]_
 
