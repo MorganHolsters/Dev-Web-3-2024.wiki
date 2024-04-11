@@ -135,9 +135,29 @@ Concernant la surveillance et la maintenance de l'application, cela peut être p
 
 [Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
 
+### Code
+Le repository est public ce qui est une menace mais aucun identifiant ou mot de passe n'est noté en clair
+
+### DB
+Seuls les personnes possédant les bons credentials peuvent se connecter et effectuer des opérations granulaires
+
+Nous avons fait en sorte qu'un utilisateur ne puisse pas enregistrer le même compte pour ne pas surcharger la DB
+
+Les mots de passe sont d'abord soumis à une fonction de hashage avant d'être enregistré dans la DB.
+
+### Serveur
+
+Un utilisateur ne peut pas accéder au contenu sans s'être authentifier au préalable.
+
+Nous utilisons les JSON Web TOken pour cela.
+
+Un Auth Guards à été mis en place pour qu'on ne puisse pas accéder au contenu en passant pas la barre de recherche sans être authentifié.
+
 # 3. Validation de la sécurité
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+
+Nous avons testé en interne sans passer par des groupes extérieurs.
 
 # 4. Cadre légal
 
