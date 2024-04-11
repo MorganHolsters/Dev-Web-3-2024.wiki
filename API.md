@@ -30,25 +30,71 @@ _Lien vers la doc, ou directement la documentation_
 
 ### Endpoint : GET /signup
 Description : Affiche le formulaire d'inscription.
+
 Méthode HTTP : GET
+
 Paramètres : Aucun
+
 Réponse réussie : Le formulaire d'inscription HTML.
 
-### Endpoint : GET /
-Description : Récupère tous les utilisateurs enregistrés dans la base de données.
-Méthode HTTP : GET
-Paramètres : Aucun
-Réponse réussie : Un tableau JSON contenant les détails de tous les utilisateurs.
 
 ### Endpoint : POST /signup
-Description : Enregistre un nouvel utilisateur.
-Méthode HTTP : POST
-Paramètres :
-name (string, obligatoire) : Le nom de l'utilisateur.
-email (string, obligatoire) : L'adresse e-mail de l'utilisateur.
-password (string, obligatoire) : Le mot de passe de l'utilisateur (minimum 8 caractères).
-Réponse réussie : Redirection vers la page de contenu principal (ici blog).
+Description : Enregistre un nouvel utilisateur. 
+
+Méthode HTTP : POST 
+
+Paramètres : 
+- name (string, obligatoire) : Le nom de l'utilisateur.
+- email (string, obligatoire) : L'adresse e-mail de l'utilisateur.
+- password (string, obligatoire) : Le mot de passe de l'utilisateur (minimum 8 caractères). 
+
+Réponse réussie : Redirection vers la page de contenu principal (ici blog). 
+
 Réponse d'erreur : Un objet JSON contenant les détails de l'erreur.
+
+
+### Endpoint : POST /login
+Description : Permet la connexion d'un utilisateur en  vérifiant les données introduits dans le formulaire avec celles stockées dans la base de données.
+
+Méthode HTTP : POST 
+
+Paramètres : aucun
+
+En cas de succès, redirection vers la page Blog.
+
+En cas d'échec, l'utilisateur reste sur la page de connexion avec ses données encodées et un message d'erreur HTTP 401 est jeté.
+
+
+### Endpoint : GET /
+Description : Récupère tous les posts enregistrés dans la base de données. 
+
+Méthode HTTP : GET 
+
+Paramètres : Aucun 
+
+Réponse réussie : Un tableau JSON contenant les détails de tous les posts. 
+
+### Endpoint : POST /
+Description : ajoute les données fournies dans le formulaire de la page Blog dans un table de la DB et met à jour le forntend avec le nouveau post.
+
+Méthode HTTP : POST
+
+Paramètres : 
+- title (string, obligatoire) : Le titre de al publication. (minimum 5 caractères)
+- body (string, obligatoire) : Le contenu de la publication. (minimum 10 caractères)
+- user (number, obligatoire) : L'id de l'utilisateur. 
+
+
+### Endpoint : DELETE /:id
+Description: Supprime de la base de données le post correspondant à l'id rentré et met à jour le frontend.
+
+Méthode HTTP : DELETE
+
+Paramètres : aucun
+
+Opération réussie : Supprime le post correspondant dans la DB et du frotend.
+
+Opération échoué : Post inexistant ou utilisateur non authentifié, message d'erreur HTTP correspondant jeté.
 
 ## 3. Outils utilisés pour développer et tester l'API 
 
