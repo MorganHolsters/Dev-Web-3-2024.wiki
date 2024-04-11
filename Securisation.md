@@ -165,13 +165,29 @@ Nous avons testé en interne sans passer par des groupes extérieurs.
 
 [Présentation des contraintes légales s'appliquant à votre application]
 
+- Protection des données personnelles : Règlement Général sur la Protection des Données (RGPD) en Europe. Cela implique de recueillir le consentement des utilisateurs pour collecter, stocker et traiter leurs données personnelles, ainsi que de garantir la sécurité de ces données.
+
+- Sécurité des transactions financières : Devoir se conformer aux normes de sécurité des données de l'industrie des cartes de paiement (PCI DSS) pour assurer la sécurité des transactions financières.
+
+- Politique de confidentialité : Élaborer une politique de confidentialité décrivant quelles données sont collectées, comment elles sont utilisées, partagées et protégées. Cette politique doit être accessible aux utilisateurs et comprendre des informations sur les cookies, les technologies de suivi et les partenaires tiers.
+
+- Droits des consommateurs : Respectez les droits des consommateurs, tels que le droit de rétractation pour les achats en ligne ou le droit à l'information.
+
+- Propriété intellectuelle : L'application respecte les lois sur la propriété intellectuelle, y compris les droits d'auteur et les marques déposées.
+
 ## 4.2 Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
+Un message apparaît sur la page d'accueil indiquant que les personnes disposant d'un compte accepte que leur données soit collectées et stockées par nos soins.
+
+Un autre message apparaît sur la page d'accueil pour informer sur le comportement à aborder (pas de publications malsaines) et des mesures prises en cas de non respect de cette consigne.
+
 # 5. Bilan et Limites
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+
+N'ayant pas un projet abouti, il n'est pas nécessaire de se pencher sur les normes de sécurité des données de l'industrie des cartes de paiement (PCI DSS). Mais si l'on souhaite implémenter cette fonctionnalité, il sera important de les prendre en compte. 
 
 
 
