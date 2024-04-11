@@ -131,8 +131,8 @@ _[Explication des conventions de codage, description des outils de "linting" et 
 - Respect des conventions de nommage (par exemple, camelCase pour les variables, PascalCase pour les classes).
 - Organisation logique des routes, middlewares et contrôleurs.
 
-## Angular
--Utilisation de l'indentation à 2 ou 4 espaces.
--Utilisation de noms de composants, services et variables explicites et significatifs.
--Respect des conventions de nommage Angular (par exemple, kebab-case pour les noms de fichiers de composants, camelCase pour les noms de propriétés).
--Organisation logique des modules, composants et services.
+## Angular 
+- Utilisation de l'indentation à 2 ou 4 espaces.
+- Utilisation de noms de composants, services et variables explicites et significatifs.
+- Respect des conventions de nommage Angular (par exemple, kebab-case pour les noms de fichiers de composants, camelCase pour les noms de propriétés).
+- Organisation logique des modules, composants et services.
