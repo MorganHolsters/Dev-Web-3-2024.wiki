@@ -124,3 +124,15 @@ _[Quels autres outils ont été utilisés?  Pourquoi?]_
 # 4. Qualité du code
 
 _[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+
+## Express 
+- Utilisation de l'indentation à 2 ou 4 espaces.
+- Utilisation de noms de variables et de fonctions explicites et significatifs.
+- Respect des conventions de nommage (par exemple, camelCase pour les variables, PascalCase pour les classes).
+- Organisation logique des routes, middlewares et contrôleurs.
+
+## Angular
+-Utilisation de l'indentation à 2 ou 4 espaces.
+-Utilisation de noms de composants, services et variables explicites et significatifs.
+-Respect des conventions de nommage Angular (par exemple, kebab-case pour les noms de fichiers de composants, camelCase pour les noms de propriétés).
+-Organisation logique des modules, composants et services.
