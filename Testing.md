@@ -23,6 +23,28 @@ INDIVIDUEL
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+Il a été choisi de réaliser des tests unitaires car cela permet de s'assurer que chaque composant de notre application fonctionne correctement et de manière isolée. 
+
+Les tests unitaires aide à détecter les bugs dès le début du processus de développement, ce qui facilite leur résolution et réduit les coûts associés à leur correction.
+
+Ils garantissent que chaque composant de l'application remplit correctement sa fonction, ce qui contribue à améliorer la qualité globale du code.
+
+Ils facilitent la maintenance de notre application en servant de documentation vivante pour le code, en décrivant comment il est censé fonctionner. 
+
+Lorsque l'on apporte des modifications au code, les tests unitaires aident à identifier rapidement si ces modifications ont des effets indésirables sur d'autres parties.
+
+
+Pour l'écriture des tests, nous avons choisi Jest qui est un framework de test JavaScript.
+
+Jest est très simple à configurer et à utiliser, ce qui le rend accessible même pour les développeurs débutants.
+
+Il utilise une syntaxe intuitive pour définir des tests, ce qui rend l'écriture de tests plus agréable et plus efficace.
+
+Sa rapidité d'exécution est essentiel lorsque vous exécutez une suite de tests à chaque modification de code.
+
+De nombreuses fonctionnalités sont intégrées, telles que le mocking, les tests asynchrones et les snapshots.
+
+
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
@@ -38,6 +60,28 @@ INDIVIDUEL
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+### Meire Julien
+
+J'ai utilisé Jest pour la rédaction de mes tests unitaires.
+
+J'ai implémenté 18 tests qui couvrent le middleware servant à s'authentifier. 
+
+Ces tests unitaires peuvent vérifier si le middleware se comporte comme prévu en simulant différentes situations, telles que la présence ou l'absence de l'en-tête d'authentification, un token valide ou invalide.
+
+Ils peuvent valider la manière dont le middleware gère les erreurs, par exemple en vérifiant si les erreurs sont correctement propagées avec le bon code d'état HTTP.
+
+J'ai également implémenté des tests pour les controllers d'identification et de publication.
+
+Ces tests couvrent les cas de tentatives d'indentification ou de publication avec des données erronées, vérifie la bonne inscription ou publication avec affichage.
+
+Des conditions pour envoyer les formulaires ont été établies, seuls des champs correctement complétés peuvent être soumis. Cela me permet de ne pas écrire de code sur la validité des données encodées.
+
+https://github.com/MorganHolsters/Dev-Web-3-2024/blob/main/backend/middleware/testMiddleware.test.js
+
+https://github.com/MorganHolsters/Dev-Web-3-2024/blob/main/backend/controllers/auth.test.js
+
+https://github.com/MorganHolsters/Dev-Web-3-2024/blob/main/backend/controllers/posts.test.js
+ 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
 [Idem]
