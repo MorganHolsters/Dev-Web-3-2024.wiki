@@ -28,7 +28,7 @@ Express-validator a été choisi pour valider les données d'entrée des utilisa
 ## 2. Documentation de l'API
 _Lien vers la doc, ou directement la documentation_
 
-### Endpoint : GET /signup
+### Endpoint : GET auth/signup
 Description : Affiche le formulaire d'inscription.
 
 Méthode HTTP : GET
@@ -38,7 +38,7 @@ Paramètres : Aucun
 Réponse réussie : Le formulaire d'inscription HTML.
 
 
-### Endpoint : POST /signup
+### Endpoint : POST auth/signup
 Description : Enregistre un nouvel utilisateur. 
 
 Méthode HTTP : POST 
@@ -53,7 +53,7 @@ Réponse réussie : Redirection vers la page de contenu principal (ici blog).
 Réponse d'erreur : Un objet JSON contenant les détails de l'erreur.
 
 
-### Endpoint : POST /login
+### Endpoint : POST auth/login
 Description : Permet la connexion d'un utilisateur en  vérifiant les données introduits dans le formulaire avec celles stockées dans la base de données.
 
 Méthode HTTP : POST 
@@ -65,7 +65,7 @@ En cas de succès, redirection vers la page Blog.
 En cas d'échec, l'utilisateur reste sur la page de connexion avec ses données encodées et un message d'erreur HTTP 401 est jeté.
 
 
-### Endpoint : GET /
+### Endpoint : GET post/
 Description : Récupère tous les posts enregistrés dans la base de données. 
 
 Méthode HTTP : GET 
@@ -74,7 +74,7 @@ Paramètres : Aucun
 
 Réponse réussie : Un tableau JSON contenant les détails de tous les posts. 
 
-### Endpoint : POST /
+### Endpoint : POST post/
 Description : ajoute les données fournies dans le formulaire de la page Blog dans un table de la DB et met à jour le forntend avec le nouveau post.
 
 Méthode HTTP : POST
@@ -85,7 +85,7 @@ Paramètres :
 - user (number, obligatoire) : L'id de l'utilisateur. 
 
 
-### Endpoint : DELETE /:id
+### Endpoint : DELETE post/:id
 Description: Supprime de la base de données le post correspondant à l'id rentré et met à jour le frontend.
 
 Méthode HTTP : DELETE
