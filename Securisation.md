@@ -145,6 +145,8 @@ Nous avons fait en sorte qu'un utilisateur ne puisse pas enregistrer le même co
 
 Les mots de passe sont d'abord soumis à une fonction de hashage avant d'être enregistré dans la DB.
 
+Les requêtes sont paramétrés. Aucun utilisateur ne peut injecter ce que bon lui semble.
+
 ### Serveur
 
 Un utilisateur ne peut pas accéder au contenu sans s'être authentifier au préalable.
