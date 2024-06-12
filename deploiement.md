@@ -13,16 +13,16 @@
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
-Heroku 
+**Heroku **
 
-Capable de lancer le backend et le frontend sur le même serveur (en théorie). J'ai réussi à compiler et et push l'application sur le git de Heroku. Ensuite, que des problèmes. 
+- Intégration avec Git
+- Support de plusieurs langages de programmation (Java, Node.js, Scala, Clojure, Python, PHP et Go)
+- Bonne scalabilité, on peut facilement augmenter ou diminuer la capacité de notre application
+- Heroku s'occupe de la plupart des aspects de la maintenance du serveur
+- Capable de lancer le backend et le frontend sur le même serveur.
+- 5€ par mois
 
-1) J'ai réussi à obtenir la page racine du site mais impossible d'accéder aux autres. Erreur 404
-
-2) En voulant apporter des corrections, j'ai fait pire que mieux et maintenant je n'ai que des erreurs  
 https://chevalhala-ce2e0d1120dd.herokuapp.com/
-
-5€ par mois
 
 ## 2. Choix du serveur d'hébergement
 
@@ -32,9 +32,40 @@ https://chevalhala-ce2e0d1120dd.herokuapp.com/
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
-A chaque push sur la branche main, un nouveau déploiement à lieu.
+J'ai utilisé l'intégration avec Github pour déployer la branche main avec l'interface graphique d'Heroku. J'ai tout de même utilisé la console pour me connecter et récupérer les logs liés à mon application et son déploiement. heroku logs --tail --app chevalhala
 
-Le site est accessible tout le temps.
+J'ai du créer une copie du projet sur un repository à mon nom. Celui renseigné pour le projet est celui de Morgan mais je n'ai pas les permissions pour l'utiliser avec Heroku.
+
+Si vous souhaitez voir le travail effectué pour le déploiement, cliquez sur ce lien : https://github.com/julienmeire/Dev-Web-3-2024
+
+J'ai eu énormément de soucis avec le déploiement et il n'est toujours pas fonctionnel 
+J'ai voulu déployer mon frontend et mon backend sur le même serveur de Heroku 
+J'ai du apporter de nombreux changements au code pour y parvenir 
+- Mettre tout mon frontend dans un dossier dans mon backend 
+- Installer toutes les dépendances 
+- Générer un Procfile et un package.json à la racine du projet 
+- Le Procfile sert à déclarer les types de processus et les commandes associées que l'application peut exécuter 
+- Le package.json sert à déclarer les dépendances et les commandes à exécuter renseignées dans les scripts 
+
+J'ai utilisé ces commandes : 
+- "start": "node backend/index.js",
+- "heroku-postbuild": "cd backend && cd frontend && npm install && npm run build"
+
+Elles ont servies à compiler le frontend avant le lancement du serveur et qu'il soit utilisé par après.
+J'ai utiliser cette commande pour indiquer à Express de servir les fichiers statiques à partir du répertoire spécifié 
+- app.use(express.static(path.join(__dirname, '/frontend/dist/posts/browser'))); 
+
+Le résultat est le suivant 
+
+![Capture d’écran 2024-06-12 101744](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/f1b23678-5454-4e84-86fb-44274d73f05b)
+
+L'application à l'air d'être correctement déployé, on peut naviguer entre les onglets. 
+Mais je ne cesse d'avoir des erreurs 500, 503 dû à des erreurs de serveurs. Les ressources n'arrivent pas à charger et j'obtiens d'abord une erreur 404.
+
+![Capture d’écran 2024-06-12 101853](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/f8273fd8-a5ef-40b9-90d2-ede15783dac3)
+
+
 
 ## 4. Automatisation (CI/CD)
+
 
