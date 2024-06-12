@@ -38,8 +38,8 @@ J'ai du créer une copie du projet sur un repository à mon nom. Celui renseign�
 
 Si vous souhaitez voir le travail effectué pour le déploiement, cliquez sur ce lien : https://github.com/julienmeire/Dev-Web-3-2024
 
-J'ai eu énormément de soucis avec le déploiement et il n'est toujours pas fonctionnel 
-J'ai voulu déployer mon frontend et mon backend sur le même serveur de Heroku 
+J'ai eu énormément de soucis avec le déploiement et il n'est toujours pas fonctionnel. 
+J'ai voulu déployer mon frontend et mon backend sur le même serveur de Heroku. 
 J'ai du apporter de nombreux changements au code pour y parvenir 
 - Mettre tout mon frontend dans un dossier dans mon backend 
 - Installer toutes les dépendances 
@@ -64,7 +64,9 @@ Mais je ne cesse d'avoir des erreurs 500, 503 dû à des erreurs de serveurs. Le
 
 ![Capture d’écran 2024-06-12 101853](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/f8273fd8-a5ef-40b9-90d2-ede15783dac3)
 
-
+J'avoue ne pas savoir d'où vient le problème. j'ai renseigné correctement les URL de mes services (private url = "https://chevalhala-ce2e0d1120dd.herokuapp.com/auth";)  
+J'ai également utiliser les process.env.PORT pour être sur d'écouter sur les bon ports.  
+Pourtant les ressources sont introuvables et ne permettent pas de faire tourner l'application correctement.
 
 ## 4. Automatisation (CI/CD)
 
