@@ -185,6 +185,8 @@ Un message apparaît sur la page d'accueil indiquant que les personnes disposant
 
 Un autre message apparaît sur la page d'accueil pour informer sur le comportement à aborder (pas de publications malsaines) et des mesures prises en cas de non respect de cette consigne.
 
+![Capture d’écran 2024-06-12 111013](https://github.com/MorganHolsters/Dev-Web-3-2024/assets/71373002/7a3eb18d-1ae1-4947-bcf7-eee47c3e56d1)
+
 # 5. Bilan et Limites
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
